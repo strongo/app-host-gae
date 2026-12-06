@@ -52,8 +52,8 @@ github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+
 github.com/stretchr/testify v1.5.1/go.mod h1:5W2xD1RspED5o8YsWQXVCued0rvSQ+mT+I5cxcmMvtA=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
-github.com/strongo/delaying v0.2.11 h1:X5OimID7TGuwR/l8V7Ztimwh35NR0xIajupgJ4uQJNQ=
-github.com/strongo/delaying v0.2.11/go.mod h1:ToAdvTbaoAgKRDPm0mdYzOb1PL+I9LN5uJwwRN6zf+g=
+github.com/strongo/delaying v0.3.0 h1:ljY0jXDIKQn6brYghHesTvLp8VHjIqNRX58fjwI9W48=
+github.com/strongo/delaying v0.3.0/go.mod h1:ToAdvTbaoAgKRDPm0mdYzOb1PL+I9LN5uJwwRN6zf+g=
 github.com/strongo/random v0.0.3 h1:R4XNjyBvlqL5Mln0meQO9d/Wy1SSN8CpCJ8sKSkIifw=
 github.com/strongo/random v0.0.3/go.mod h1:V/TldevwaA3XYhJApc5kQUmpAVUZhoEcsdl5m1+emx4=
 github.com/strongo/slice v0.3.16 h1:y8EySGXF3DhqSXwfcuKK0t0Xmnsl4FGltZFH+hSi79k=
