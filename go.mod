@@ -6,8 +6,8 @@ toolchain go1.27.5
 
 require (
 	github.com/stretchr/testify v1.12.1
-	github.com/strongo/delaying v0.3.0
-	github.com/strongo/strongoapp v0.31.75
+	github.com/strongo/delaying v0.3.1
+	github.com/strongo/strongoapp v0.31.76
 	google.golang.org/appengine/v2 v2.1.0
 )
 
